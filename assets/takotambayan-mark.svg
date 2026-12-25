@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TakoTambayan takoyaki emblem">
+ <defs><linearGradient id="amber" x1=".2" y1=".2" x2=".9" y2="1"><stop stop-color="#fbd1a4"/><stop offset="1" stop-color="#d78b53"/></linearGradient></defs>
+ <circle cx="64" cy="64" r="59" fill="#0b1012" stroke="#F4B77E" stroke-width="2.1"/>
+ <circle cx="64" cy="64" r="53.5" fill="none" stroke="#F4B77E" stroke-opacity=".24" stroke-width=".7"/>
+ <path d="M43 33c-5-6 6-10 0-17M58 30c-6-7 6-10 1-18M73 33c-4-5 6-11 2-16" stroke="#F4B77E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+ <circle cx="64" cy="73" r="31.5" fill="url(#amber)"/>
+ <path d="M41 50c12-11 33-10 46 1" stroke="#f9ead5" stroke-width="3.1" stroke-linecap="round" fill="none" opacity=".95"/>
+ <path d="M37.5 70c12-11 34-13 53-5M38 83c16 7 36 8 50-3" stroke="#5e3021" stroke-width="5.8" stroke-linecap="round" fill="none"/>
+ <path d="M43 66c11-7 28-8 40-4M45 87c12 5 25 4 38-1" stroke="#f3efe4" stroke-width="3.3" stroke-linecap="round" fill="none"/>
+ <circle cx="48" cy="57" r="2.6" fill="#29453c"/><circle cx="70" cy="88" r="2.2" fill="#29453c"/><circle cx="74" cy="53" r="2.3" fill="#29453c"/>
+ <path d="M67 46L107 25" stroke="#0b1012" stroke-width="8" stroke-linecap="round"/>
+ <path d="M67 45L107 24" stroke="#f3efe4" stroke-width="3.4" stroke-linecap="round"/>
+ <path d="M72 52L111 34" stroke="#0b1012" stroke-width="8" stroke-linecap="round"/>
+ <path d="M72 51L111 33" stroke="#f4b77e" stroke-width="3.4" stroke-linecap="round"/>
+ <path d="M50 104c9 3 22 3 30 0" stroke="#F4B77E" stroke-width="2" fill="none" stroke-linecap="round" opacity=".75"/>
+ </svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48" fill="none" stroke="#0b1012" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <g id="dumpling" stroke-width="2.1">
+   <path d="M-1-11Q-6-10-5-5C-10 0-4 9 1 11 9 6 7 1 4-5Z" fill="#d78b53"/>
+   <path d="M-4-6Q-7 0 0 7 5 4 3-3L0-9Z" fill="#f4b77e" stroke="none"/>
+   <path d="M-5-4q1-3 4-3M-2-7l2-2" stroke="#f3efe4" stroke-width="2.6"/>
+   <path d="m0 7 3-3" stroke="#5e3021"/>
+  </g>
+ </defs>
+ <use href="#dumpling" x="9" y="30"/><use href="#dumpling" x="16.5" y="27"/><use href="#dumpling" x="24" y="24"/><use href="#dumpling" x="31.5" y="21"/><use href="#dumpling" x="39" y="18"/>
+</svg>
